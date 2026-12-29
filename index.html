@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jason &amp; Cimmie — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f5fc;
+      --surface: #ffffff;
+      --lavender-soft: #efe8f8;
+      --lavender: #9b82c4;
+      --lavender-deep: #5e4386;
+      --ink: #2b213a;
+      --muted: #6c5f7e;
+      --gold: #c59b4b;
+      --gold-light: #e7cf9a;
+      --border: rgba(197, 155, 75, 0.32);
+      --shadow: 0 24px 60px rgba(62, 41, 92, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(185, 158, 226, 0.28), transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(217, 185, 118, 0.2), transparent 40%),
+        radial-gradient(circle at 50% 95%, rgba(155, 130, 196, 0.18), transparent 48%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .invite-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+    }
+    .invite-shell::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(197, 155, 75, 0.28);
+      border-radius: 20px;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .hero {
+      position: relative;
+      padding: 64px 32px 48px;
+      text-align: center;
+      background: linear-gradient(180deg, #f3ecfb 0%, #fbf9fe 72%, #ffffff 100%);
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .script-names {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3rem, 8vw, 4.6rem);
+      font-weight: 400;
+      color: var(--lavender-deep);
+      line-height: 1.12;
+    }
+    .amp {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.55rem;
+      color: var(--gold);
+      margin: 2px 0;
+    }
+    .date-banner {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 24px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .date-banner span.dot { color: var(--gold); }
+    .photo-section {
+      padding: 8px 36px 28px;
+      text-align: center;
+      position: relative;
+      z-index: 3;
+    }
+    .arch-frame {
+      max-width: 390px;
+      margin: 0 auto;
+      padding: 10px;
+      border-radius: 220px 220px 24px 24px;
+      background: linear-gradient(145deg, var(--gold-light), var(--lavender-soft), var(--gold));
+      box-shadow: 0 18px 40px rgba(94, 67, 134, 0.16);
+    }
+    .arch-frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 212px 212px 18px 18px;
+      background: var(--lavender-soft);
+    }
+    .photo-controls {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .photo-btn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .photo-btn.active, .photo-btn:hover {
+      background: var(--lavender-deep);
+      color: #fff;
+      border-color: var(--lavender-deep);
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 12px auto 32px;
+      max-width: 320px;
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .section {
+      padding: 0 36px 40px;
+      text-align: center;
+      position: relative;
+      z-index: 3;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--lavender-deep);
+      margin-bottom: 10px;
+    }
+    .lead {
+      max-width: 540px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(68px, 1fr));
+      gap: 12px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .count-box {
+      background: linear-gradient(180deg, #faf7fd 0%, #f1e9fa 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 10px;
+    }
+    .count-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.3rem;
+      font-weight: 600;
+      color: var(--lavender-deep);
+      line-height: 1;
+    }
+    .count-label {
+      margin-top: 6px;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+      text-align: left;
+    }
+    .event-card {
+      background: linear-gradient(180deg, #ffffff 0%, #faf6fe 100%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .event-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .event-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      color: var(--lavender-deep);
+      margin-top: 4px;
+    }
+    .event-time { font-weight: 600; color: var(--ink); font-size: 0.95rem; margin-top: 6px; }
+    .event-venue { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .btn-map {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--lavender-deep);
+      color: #fff;
+      font-size: 0.86rem;
+      font-weight: 500;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .btn-map:hover { background: #483268; transform: translateY(-1px); }
+    .palette-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--lavender-soft);
+      color: var(--lavender-deep);
+      font-size: 0.86rem;
+      margin-top: 8px;
+    }
+    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.12); }
+    .rsvp-box {
+      max-width: 540px;
+      margin: 16px auto 0;
+      background: #faf7fd;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      text-align: left;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    input, select, textarea {
+      font-family: inherit;
+      font-size: 0.92rem;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(94, 67, 134, 0.22);
+      background: #fff;
+      color: var(--ink);
+    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+    .btn-submit {
+      margin-top: 16px;
+      width: 100%;
+      padding: 13px 20px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--lavender-deep), var(--lavender));
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+    }
+    .rsvp-status { margin-top: 12px; font-size: 0.9rem; color: var(--lavender-deep); text-align: center; min-height: 1.4em; }
+    footer { text-align: center; padding: 12px 24px 42px; color: var(--muted); font-size: 0.85rem; position: relative; z-index: 3; }
+    @media (max-width: 600px) {
+      .hero { padding: 52px 20px 36px; }
+      .section, .photo-section { padding-left: 20px; padding-right: 20px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .date-banner { flex-direction: column; gap: 4px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="invite-shell">
+    <header class="hero">
+      <p class="eyebrow">Together With Their Families</p>
+      <h1 class="script-names">
+        Jason D&apos;Costa
+        <span class="amp">&amp;</span>
+        Cimmie Lizzy Luis
+      </h1>
+      <div class="date-banner">
+        <span>Tuesday</span>
+        <span class="dot">&#10022;</span>
+        <span>26 October 2027</span>
+        <span class="dot">&#10022;</span>
+        <span>Lavender &amp; Gold</span>
+      </div>
+    </header>
+
+    <section class="photo-section" aria-label="Couple portraits">
+      <div class="arch-frame">
+        <img id="couplePhoto" src="" alt="Jason D'Costa and Cimmie Lizzy Luis" />
+      </div>
+      <div class="photo-controls" id="photoControls"></div>
+    </section>
+
+    <div class="divider">&#10040;</div>
+
+    <section class="section">
+      <h2 class="section-title">Counting Down to Forever</h2>
+      <p class="lead">With joyful hearts, we invite you to witness our vows and celebrate the beginning of our marriage.</p>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="count-box"><div class="count-num" id="days">--</div><div class="count-label">Days</div></div>
+        <div class="count-box"><div class="count-num" id="hours">--</div><div class="count-label">Hours</div></div>
+        <div class="count-box"><div class="count-num" id="minutes">--</div><div class="count-label">Minutes</div></div>
+        <div class="count-box"><div class="count-num" id="seconds">--</div><div class="count-label">Seconds</div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Wedding Celebrations</h2>
+      <div class="events-grid">
+        <article class="event-card">
+          <div>
+            <div class="event-tag">Ceremony</div>
+            <h3 class="event-name">Nuptials</h3>
+            <p class="event-time">26 October 2027 &bull; 3:30 PM</p>
+            <p class="event-venue">Church Ceremony</p>
+          </div>
+          <a class="btn-map" href="https://share.google/LyCbTAK5cKjIaxP7b" target="_blank" rel="noopener noreferrer">Open Church in Maps</a>
+        </article>
+        <article class="event-card">
+          <div>
+            <div class="event-tag">Evening Celebration</div>
+            <h3 class="event-name">Reception</h3>
+            <p class="event-time">26 October 2027 &bull; 6:30 PM</p>
+            <p class="event-venue">Velorian</p>
+          </div>
+          <a class="btn-map" href="https://share.google/NV3QlDCRHN9oJbFeP" target="_blank" rel="noopener noreferrer">Open Velorian in Maps</a>
+        </article>
+      </div>
+      <div class="palette-strip">
+        <span>Theme Palette:</span>
+        <span class="swatch" style="background:#5e4386;" title="Deep Lavender"></span>
+        <span class="swatch" style="background:#efe8f8;" title="Soft Lavender"></span>
+        <span class="swatch" style="background:#c59b4b;" title="Antique Gold"></span>
+        <strong>Lavender &amp; Gold</strong>
+      </div>
+    </section>
+
+    <section class="section" id="rsvp">
+      <h2 class="section-title">Kindly Reply</h2>
+      <p class="lead">Let us know if you&apos;ll be joining us for the nuptials, reception, or both.</p>
+      <form class="rsvp-box" id="rsvpForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="guestName">Your Name</label>
+            <input id="guestName" name="guestName" type="text" required placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label for="guestsCount">Guests</label>
+            <select id="guestsCount" name="guestsCount">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="attendance">Attendance</label>
+            <select id="attendance" name="attendance">
+              <option value="Nuptials &amp; Reception">Joyfully Attending Nuptials &amp; Reception</option>
+              <option value="Nuptials Only">Attending Nuptials Only</option>
+              <option value="Reception Only">Attending Reception Only</option>
+              <option value="Regretfully Decline">Regretfully Unable to Attend</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="note">Blessings or Notes</label>
+            <textarea id="note" name="note" rows="3" placeholder="Share a wish for Jason &amp; Cimmie..."></textarea>
+          </div>
+        </div>
+        <button class="btn-submit" type="submit">Send RSVP</button>
+        <p class="rsvp-status" id="rsvpStatus"></p>
+      </form>
+    </section>
+
+    <footer>Jason D&apos;Costa &amp; Cimmie Lizzy Luis &bull; 26 October 2027</footer>
+  </main>
+
+  <script>
+    const COUPLE_PHOTOS = [
+      { label: "Frame", src: "./Frame%20photo.jpeg" },
+      { label: "Photo 2", src: "./DSC_9423%20(2).jpg" },
+      { label: "Photo 3", src: "./DSC_9318%20(2).jpeg" },
+      { label: "Photo 4", src: "./DSC_9318%20(1).jpg" },
+      { label: "Photo 5", src: "./DSC_9165.jpg" }
+    ];
+
+    const imgEl = document.getElementById("couplePhoto");
+    const controlsEl = document.getElementById("photoControls");
+
+    function setPhoto(index) {
+      const item = COUPLE_PHOTOS[index];
+      imgEl.src = item.src;
+      [...controlsEl.children].forEach((btn, i) => btn.classList.toggle("active", i === index));
+    }
+
+    COUPLE_PHOTOS.forEach((item, index) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "photo-btn" + (index === 0 ? " active" : "");
+      btn.textContent = item.label;
+      btn.addEventListener("click", () => setPhoto(index));
+      controlsEl.appendChild(btn);
+    });
+    setPhoto(0);
+
+    const targetDate = new Date(2027, 9, 26, 15, 30, 0).getTime();
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    function updateCountdown() {
+      const diff = Math.max(0, targetDate - Date.now());
+      daysEl.textContent = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, "0");
+      hoursEl.textContent = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, "0");
+      minutesEl.textContent = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, "0");
+      secondsEl.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+        const WHATSAPP_NUMBER = "919552117450"; // Replace with country code + number (no + or spaces)
+
+    const rsvpForm = document.getElementById("rsvpForm");
+    const rsvpStatus = document.getElementById("rsvpStatus");
+
+    rsvpForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("guestName").value.trim();
+      const guests = document.getElementById("guestsCount").value;
+      const attendance = document.getElementById("attendance").value;
+      const note = document.getElementById("note").value.trim();
+
+      const text = [
+        "Wedding RSVP — Jason & Cimmie",
+        `Name: ${name}`,
+        `Guests: ${guests}`,
+        `Attendance: ${attendance}`,
+        note ? `Notes: ${note}` : ""
+      ].filter(Boolean).join("\n");
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      rsvpStatus.textContent = "Opening WhatsApp with your RSVP...";
+      window.open(url, "_blank", "noopener,noreferrer");
+      rsvpForm.reset();
+    });
+  </script>
+</body>
+</html>

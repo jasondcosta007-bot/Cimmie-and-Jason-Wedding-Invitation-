@@ -729,6 +729,41 @@
       box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
     }
 
+    .attendance-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid rgba(179, 157, 219, 0.9);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .attendance-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 !important;
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+      font-weight: 600 !important;
+      font-size: 1rem !important;
+      cursor: pointer;
+    }
+
+    .attendance-option input[type="checkbox"] {
+      width: auto;
+      accent-color: #7e57c2;
+    }
+
+    .attendance-hint {
+      display: block;
+      margin-top: 5px;
+      color: #6b5b7b;
+      font-style: italic;
+      font-size: 0.88rem;
+    }
+
     .form-error {
       color: #a62639;
       font-size: 0.88rem;
@@ -824,12 +859,10 @@
             <path d="M22 86 C16 68, 22 54, 34 48 C34 64, 30 76, 22 86 Z" fill="url(#leafSage)"/>
             <path d="M46 60 C38 44, 48 30, 64 28 C58 42, 54 52, 46 60 Z" fill="url(#leafSage)"/>
             <path d="M62 66 C78 68, 92 60, 98 46 C82 50, 72 56, 62 66 Z" fill="url(#leafSage)"/>
-            <!-- Layered Rose -->
             <circle cx="38" cy="38" r="24" fill="url(#roseOuter)"/>
             <path d="M20 34 C22 18, 42 14, 54 24 C60 32, 54 48, 42 54 C28 58, 16 48, 20 34 Z" fill="url(#roseInner)" opacity="0.72"/>
             <path d="M28 36 C30 26, 44 25, 48 35 C50 43, 40 49, 32 45 C26 42, 26 39, 28 36 Z" fill="url(#roseBlush)"/>
             <path d="M35 37 C37 32, 43 33, 43 38 C43 42, 37 43, 35 39 Z" fill="#8d68a8" opacity="0.55"/>
-            <!-- Lavender Spike -->
             <path d="M66 28 Q84 16 104 8" stroke="#6c5884" stroke-width="1.6" fill="none"/>
             <ellipse cx="76" cy="21" rx="5.5" ry="3" transform="rotate(-24 76 21)" fill="url(#lavFloret)"/>
             <ellipse cx="85" cy="16" rx="5" ry="2.8" transform="rotate(-26 85 16)" fill="url(#lavFloret)"/>
@@ -868,18 +901,14 @@
 
           <!-- Realistic Lavender & Rose Botanical Banner -->
           <svg class="botanical-banner" viewBox="0 0 280 78" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Stems -->
             <path d="M18 54 Q88 30 140 44 Q192 30 262 54" stroke="url(#stemGold)" stroke-width="1.6" fill="none"/>
-            <!-- Sage Leaves -->
             <path d="M56 44 C44 30, 50 18, 66 22 C64 32, 62 38, 56 44 Z" fill="url(#leafSage)"/>
             <path d="M224 44 C236 30, 230 18, 214 22 C216 32, 218 38, 224 44 Z" fill="url(#leafSage)"/>
             <path d="M104 38 C98 24, 108 16, 118 22 C114 30, 110 34, 104 38 Z" fill="url(#leafSage)"/>
             <path d="M176 38 C182 24, 172 16, 162 22 C166 30, 170 34, 176 38 Z" fill="url(#leafSage)"/>
-            <!-- Center Blush Rose -->
             <circle cx="140" cy="42" r="16" fill="url(#roseOuter)"/>
             <path d="M128 38 C132 28, 148 28, 152 38 C155 48, 144 55, 134 52 Z" fill="url(#roseBlush)"/>
             <path d="M135 41 C138 36, 144 37, 145 42 C145 46, 139 48, 136 45 Z" fill="#b48bc9" opacity="0.5"/>
-            <!-- Left Lavender Spikes -->
             <g transform="translate(88, 30) rotate(-22)">
               <path d="M-26 10 L26 2" stroke="#6d5987" stroke-width="1.3"/>
               <ellipse cx="-14" cy="7" rx="5.5" ry="2.8" fill="url(#lavFloret)"/>
@@ -888,7 +917,6 @@
               <ellipse cx="15" cy="3" rx="4.2" ry="2.2" fill="url(#lavFloret)"/>
               <ellipse cx="23" cy="2.2" rx="3" ry="1.8" fill="#d4af37"/>
             </g>
-            <!-- Right Lavender Spikes -->
             <g transform="translate(192, 30) rotate(22) scale(-1, 1)">
               <path d="M-26 10 L26 2" stroke="#6d5987" stroke-width="1.3"/>
               <ellipse cx="-14" cy="7" rx="5.5" ry="2.8" fill="url(#lavFloret)"/>
@@ -916,7 +944,7 @@
             <div class="date-day">Carmona, Goa</div>
           </div>
 
-          <!-- Save The Date Button -->
+          <!-- Save The Date Button (no .ics label) -->
           <button class="btn-outline" onclick="downloadICS()">Save the Date</button>
 
           <div class="divider"><span></span><i>✦</i><span></span></div>
@@ -974,7 +1002,7 @@
               <button class="gallery-btn prev" onclick="changeSlide(-1)" aria-label="Previous photo">‹</button>
               <button class="gallery-btn next" onclick="changeSlide(1)" aria-label="Next photo">›</button>
 
-                            <div class="gallery-slide active">
+              <div class="gallery-slide active">
                 <img src="./DSC_9165.jpg" alt="Jason and Cimmie toast" onerror="handleImgError(this, 'DSC_9165.jpg')">
               </div>
               <div class="gallery-slide">
@@ -989,7 +1017,7 @@
               <div class="gallery-slide">
                 <img src="./Frame%20photo.jpeg" alt="Jason and Cimmie celebration" onerror="handleImgError(this, 'Frame photo.jpeg')">
               </div>
-
+            </div>
             <div class="gallery-dots" id="gallery-dots"></div>
           </div>
           <div class="gallery-caption" id="gallery-caption">A toast to forever</div>
@@ -1004,27 +1032,34 @@
 
           <form class="rsvp-box" onsubmit="sendRSVP(event)">
             <div class="form-group">
-              <label for="rsvp-name">Full Name *</label>
-              <input type="text" id="rsvp-name" placeholder="Enter your name" required />
+              <label for="rsvp-name">Name *</label>
+              <input type="text" id="rsvp-name" placeholder="Jason" required />
             </div>
 
             <div class="form-group">
-              <label for="rsvp-status">Will You Attend?</label>
-              <select id="rsvp-status">
-                <option value="Joyfully Attending">Joyfully Attending</option>
-                <option value="Regretfully Declining">Regretfully Declining</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="rsvp-guests">Number of Guests</label>
+              <label for="rsvp-guests">Guests</label>
               <select id="rsvp-guests">
-                <option value="1">1 Guest</option>
-                <option value="2" selected>2 Guests</option>
-                <option value="3">3 Guests</option>
-                <option value="4">4 Guests</option>
-                <option value="5+">5+ Guests</option>
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
               </select>
+            </div>
+
+            <div class="form-group">
+              <label>Attendance *</label>
+              <div class="attendance-group">
+                <label class="attendance-option">
+                  <input type="checkbox" id="attend-nuptials" checked />
+                  Nuptials (3:30 PM, Church)
+                </label>
+                <label class="attendance-option">
+                  <input type="checkbox" id="attend-reception" checked />
+                  Reception (6:30 PM, Velorian's)
+                </label>
+              </div>
+              <small class="attendance-hint">Uncheck both if you are unable to attend.</small>
             </div>
 
             <div class="form-group">
@@ -1268,8 +1303,9 @@
     function sendRSVP(event) {
       event.preventDefault();
       const name = document.getElementById('rsvp-name').value.trim();
-      const status = document.getElementById('rsvp-status').value;
       const guests = document.getElementById('rsvp-guests').value;
+      const nuptials = document.getElementById('attend-nuptials').checked;
+      const reception = document.getElementById('attend-reception').checked;
       const note = document.getElementById('rsvp-note').value.trim();
       const errorEl = document.getElementById('form-error');
 
@@ -1279,15 +1315,26 @@
       }
       errorEl.style.display = 'none';
 
-      let message = 'Hello Jason & Cimmie!%0A%0A';
-      message += '*Wedding RSVP - 26 Oct 2027*%0A';
-      message += `*Name:* ${encodeURIComponent(name)}%0A`;
-      message += `*Status:* ${encodeURIComponent(status)}%0A`;
-      message += `*Guests:* ${encodeURIComponent(guests)}`;
-      if (note) {
-        message += `%0A*Message/Song:* ${encodeURIComponent(note)}`;
+      let attendance = 'Unable to Attend';
+      if (nuptials && reception) {
+        attendance = 'Nuptials & Reception';
+      } else if (nuptials) {
+        attendance = 'Nuptials Only';
+      } else if (reception) {
+        attendance = 'Reception Only';
       }
 
+      const lines = [
+        'Wedding RSVP — Jason & Cimmie',
+        `Name: ${name}`,
+        `Guests: ${guests}`,
+        `Attendance: ${attendance}`
+      ];
+      if (note) {
+        lines.push(`Message: ${note}`);
+      }
+
+      const message = encodeURIComponent(lines.join('\n'));
       const phone = '919552117450';
       window.open(`https://wa.me/${phone}?text=${message}`, '_blank', 'noopener,noreferrer');
     }

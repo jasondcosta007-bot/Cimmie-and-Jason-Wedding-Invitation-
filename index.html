@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Jason & Cimmie | Wedding Invitation</title>
+  <title>Jason &amp; Cimmie | Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@
       position: relative;
     }
 
-    /* Ambient Bokeh & Petals Canvas */
+    /* Ambient Petals & Sparkles Canvas */
     #fx-canvas {
       position: fixed;
       inset: 0;
@@ -62,7 +62,7 @@
       bottom: -140px;
       border-radius: 50% 50% 48% 48% / 55% 55% 45% 45%;
       opacity: 0.88;
-      box-shadow: inset -8px -10px 18px rgba(0,0,0,0.12), inset 6px 8px 14px rgba(255,255,255,0.65);
+      box-shadow: inset -8px -10px 18px rgba(0, 0, 0, 0.12), inset 6px 8px 14px rgba(255, 255, 255, 0.65);
       animation: floatUp linear infinite;
     }
 
@@ -158,11 +158,10 @@
       background: linear-gradient(145deg, #ffffff 0%, var(--lav-light) 100%);
       border-radius: 10px;
       border: 2px solid var(--gold);
-      box-shadow: var(--shadow), 0 0 0 6px rgba(255,255,255,0.45);
+      box-shadow: var(--shadow), 0 0 0 6px rgba(255, 255, 255, 0.45);
       overflow: hidden;
     }
 
-    /* Inner flap triangles */
     .envelope-body::before,
     .envelope-body::after {
       content: '';
@@ -172,12 +171,12 @@
     }
 
     .envelope-body::before {
-      background: linear-gradient(135deg, rgba(179,157,219,0.22) 50%, transparent 50%);
+      background: linear-gradient(135deg, rgba(179, 157, 219, 0.22) 50%, transparent 50%);
       clip-path: polygon(0 0, 50% 56%, 0 100%);
     }
 
     .envelope-body::after {
-      background: linear-gradient(225deg, rgba(179,157,219,0.22) 50%, transparent 50%);
+      background: linear-gradient(225deg, rgba(179, 157, 219, 0.22) 50%, transparent 50%);
       clip-path: polygon(100% 0, 50% 56%, 100% 100%);
     }
 
@@ -193,14 +192,13 @@
       transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
       z-index: 4;
       border-top: 2px solid var(--gold);
-      filter: drop-shadow(0 6px 8px rgba(74,53,102,0.16));
+      filter: drop-shadow(0 6px 8px rgba(74, 53, 102, 0.16));
     }
 
     .envelope-wrapper.open .envelope-flap {
       transform: rotateX(180deg);
     }
 
-    /* Satin Gold Ribbon */
     .ribbon-v, .ribbon-h {
       position: absolute;
       background: linear-gradient(90deg, var(--gold-dark), var(--gold-light), var(--gold), var(--gold-dark));
@@ -234,7 +232,7 @@
       border-radius: 50%;
       background: radial-gradient(circle at 30% 30%, #fff6d1 0%, var(--gold) 48%, var(--gold-dark) 100%);
       border: 2px solid #fff3c4;
-      box-shadow: 0 8px 20px rgba(74,53,102,0.35), 0 0 18px rgba(212,175,55,0.55);
+      box-shadow: 0 8px 20px rgba(74, 53, 102, 0.35), 0 0 18px rgba(212, 175, 55, 0.55);
       z-index: 6;
       display: flex;
       align-items: center;
@@ -303,7 +301,6 @@
       display: flex;
     }
 
-    /* Ornate Gold Scroll Rods */
     .scroll-rod {
       width: 106%;
       max-width: 486px;
@@ -326,18 +323,17 @@
       border-radius: 6px;
       background: linear-gradient(180deg, #fff5c9, #d4af37, #8b6914);
       border: 1px solid #fff3c4;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
     }
 
     .scroll-rod::before { left: -8px; }
     .scroll-rod::after { right: -8px; }
 
-    /* Unrolling Parchment Body */
     .scroll-card {
       width: 100%;
       background:
-        radial-gradient(circle at top left, rgba(179,157,219,0.22), transparent 40%),
-        radial-gradient(circle at bottom right, rgba(212,175,55,0.14), transparent 42%),
+        radial-gradient(circle at top left, rgba(179, 157, 219, 0.22), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(212, 175, 55, 0.14), transparent 42%),
         linear-gradient(180deg, #fffdf9 0%, #faf6ff 50%, #fffdf9 100%);
       border-left: 3px solid var(--gold);
       border-right: 3px solid var(--gold);
@@ -350,7 +346,7 @@
     }
 
     .scroll-wrapper.unrolled .scroll-card {
-      max-height: 4500px;
+      max-height: 4800px;
       opacity: 1;
     }
 
@@ -360,7 +356,6 @@
       position: relative;
     }
 
-    /* Decorative Inner Gold Border */
     .card-inner::before {
       content: '';
       position: absolute;
@@ -369,11 +364,28 @@
       pointer-events: none;
     }
 
-    .lavender-sprig {
-      width: 110px;
+    /* Realistic Corner Floral Clusters */
+    .corner-flora {
+      position: absolute;
+      width: 108px;
+      height: 108px;
+      pointer-events: none;
+      z-index: 2;
+      filter: drop-shadow(0 3px 6px rgba(47, 31, 68, 0.14));
+    }
+
+    .corner-flora.top-left { top: 4px; left: 4px; }
+    .corner-flora.top-right { top: 4px; right: 4px; transform: scaleX(-1); }
+    .corner-flora.bottom-left { bottom: 4px; left: 4px; transform: scaleY(-1); }
+    .corner-flora.bottom-right { bottom: 4px; right: 4px; transform: scale(-1); }
+
+    .botanical-banner {
+      width: 240px;
+      max-width: 100%;
       height: auto;
       margin: 0 auto 8px;
       display: block;
+      filter: drop-shadow(0 3px 6px rgba(47, 31, 68, 0.12));
     }
 
     .eyebrow {
@@ -433,9 +445,9 @@
     }
 
     .date-banner {
-      background: linear-gradient(135deg, rgba(230,224,248,0.65), rgba(243,229,171,0.42));
-      border-top: 1px solid rgba(212,175,55,0.55);
-      border-bottom: 1px solid rgba(212,175,55,0.55);
+      background: linear-gradient(135deg, rgba(230, 224, 248, 0.65), rgba(243, 229, 171, 0.42));
+      border-top: 1px solid rgba(212, 175, 55, 0.55);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.55);
       padding: 14px 12px;
       margin: 14px 0 20px;
     }
@@ -456,7 +468,6 @@
       margin: 2px 0;
     }
 
-    /* Section Headings */
     .section-title {
       font-family: 'Great Vibes', cursive;
       font-size: 2.2rem;
@@ -543,11 +554,12 @@
     }
 
     .photo-fallback {
-      padding: 20px;
+      padding: 20px 48px;
       color: var(--plum);
       font-style: italic;
       font-size: 0.95rem;
       text-align: center;
+      line-height: 1.45;
     }
 
     .gallery-btn {
@@ -555,22 +567,23 @@
       top: 50%;
       transform: translateY(-50%);
       z-index: 5;
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       border: 1px solid var(--gold);
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(4px);
       color: var(--plum);
       font-size: 1.2rem;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
     }
 
-    .gallery-btn.prev { left: 10px; }
-    .gallery-btn.next { right: 10px; }
+    .gallery-btn.prev { left: 8px; }
+    .gallery-btn.next { right: 8px; }
 
     .gallery-dots {
       display: flex;
@@ -672,7 +685,7 @@
 
     /* RSVP Form */
     .rsvp-box {
-      background: linear-gradient(180deg, rgba(243,239,250,0.85), rgba(255,255,255,0.95));
+      background: linear-gradient(180deg, rgba(243, 239, 250, 0.85), rgba(255, 255, 255, 0.95));
       border: 1.5px solid var(--gold);
       border-radius: 14px;
       padding: 20px 16px;
@@ -742,8 +755,44 @@
   <!-- Floating Balloons -->
   <div class="balloons-layer" id="balloons-layer"></div>
 
-  <!-- Petals, Bokeh & Fireworks Canvas -->
+  <!-- Petals & Gold Sparkles FX -->
   <canvas id="fx-canvas"></canvas>
+
+  <!-- Shared SVG Botanical Gradients -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="roseOuter" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="55%" stop-color="#f3e8fa"/>
+        <stop offset="100%" stop-color="#cbb6e8"/>
+      </radialGradient>
+      <radialGradient id="roseInner" cx="40%" cy="35%" r="68%">
+        <stop offset="0%" stop-color="#f7f0fc"/>
+        <stop offset="65%" stop-color="#d8c3f0"/>
+        <stop offset="100%" stop-color="#9e7ec9"/>
+      </radialGradient>
+      <radialGradient id="roseBlush" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#fff9fc"/>
+        <stop offset="60%" stop-color="#f4dce9"/>
+        <stop offset="100%" stop-color="#d6aec6"/>
+      </radialGradient>
+      <linearGradient id="leafSage" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9cb59c"/>
+        <stop offset="55%" stop-color="#69896c"/>
+        <stop offset="100%" stop-color="#456149"/>
+      </linearGradient>
+      <linearGradient id="lavFloret" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#d1c1f0"/>
+        <stop offset="55%" stop-color="#9575cd"/>
+        <stop offset="100%" stop-color="#5e3d96"/>
+      </linearGradient>
+      <linearGradient id="stemGold" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#8b6b18"/>
+        <stop offset="50%" stop-color="#e5c76b"/>
+        <stop offset="100%" stop-color="#8b6b18"/>
+      </linearGradient>
+    </defs>
+  </svg>
 
   <main class="stage">
     <!-- 1. ENVELOPE OPENING SCREEN -->
@@ -769,16 +818,85 @@
 
       <article class="scroll-card">
         <div class="card-inner">
-          <!-- Minimal SVG Lavender Sprig -->
-          <svg class="lavender-sprig" viewBox="0 0 120 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M10 32 Q60 12 110 32" stroke="#7e57c2" stroke-width="1.5" fill="none"/>
-            <circle cx="38" cy="21" r="3" fill="#b39ddb"/>
-            <circle cx="46" cy="18" r="3.4" fill="#9575cd"/>
-            <circle cx="55" cy="16" r="3.5" fill="#7e57c2"/>
-            <circle cx="65" cy="16" r="3.5" fill="#7e57c2"/>
-            <circle cx="74" cy="18" r="3.4" fill="#9575cd"/>
-            <circle cx="82" cy="21" r="3" fill="#b39ddb"/>
-            <circle cx="60" cy="12" r="2.5" fill="#d4af37"/>
+          <!-- 4 Realistic Corner Floral Clusters -->
+          <svg class="corner-flora top-left" viewBox="0 0 120 120" fill="none">
+            <path d="M8 106 C28 74, 58 42, 108 14" stroke="url(#leafSage)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M22 86 C16 68, 22 54, 34 48 C34 64, 30 76, 22 86 Z" fill="url(#leafSage)"/>
+            <path d="M46 60 C38 44, 48 30, 64 28 C58 42, 54 52, 46 60 Z" fill="url(#leafSage)"/>
+            <path d="M62 66 C78 68, 92 60, 98 46 C82 50, 72 56, 62 66 Z" fill="url(#leafSage)"/>
+            <!-- Layered Rose -->
+            <circle cx="38" cy="38" r="24" fill="url(#roseOuter)"/>
+            <path d="M20 34 C22 18, 42 14, 54 24 C60 32, 54 48, 42 54 C28 58, 16 48, 20 34 Z" fill="url(#roseInner)" opacity="0.72"/>
+            <path d="M28 36 C30 26, 44 25, 48 35 C50 43, 40 49, 32 45 C26 42, 26 39, 28 36 Z" fill="url(#roseBlush)"/>
+            <path d="M35 37 C37 32, 43 33, 43 38 C43 42, 37 43, 35 39 Z" fill="#8d68a8" opacity="0.55"/>
+            <!-- Lavender Spike -->
+            <path d="M66 28 Q84 16 104 8" stroke="#6c5884" stroke-width="1.6" fill="none"/>
+            <ellipse cx="76" cy="21" rx="5.5" ry="3" transform="rotate(-24 76 21)" fill="url(#lavFloret)"/>
+            <ellipse cx="85" cy="16" rx="5" ry="2.8" transform="rotate(-26 85 16)" fill="url(#lavFloret)"/>
+            <ellipse cx="94" cy="12" rx="4.2" ry="2.4" transform="rotate(-28 94 12)" fill="url(#lavFloret)"/>
+          </svg>
+          <svg class="corner-flora top-right" viewBox="0 0 120 120" fill="none">
+            <path d="M8 106 C28 74, 58 42, 108 14" stroke="url(#leafSage)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M22 86 C16 68, 22 54, 34 48 C34 64, 30 76, 22 86 Z" fill="url(#leafSage)"/>
+            <path d="M46 60 C38 44, 48 30, 64 28 C58 42, 54 52, 46 60 Z" fill="url(#leafSage)"/>
+            <circle cx="38" cy="38" r="24" fill="url(#roseOuter)"/>
+            <path d="M20 34 C22 18, 42 14, 54 24 C60 32, 54 48, 42 54 C28 58, 16 48, 20 34 Z" fill="url(#roseInner)" opacity="0.72"/>
+            <path d="M28 36 C30 26, 44 25, 48 35 C50 43, 40 49, 32 45 C26 42, 26 39, 28 36 Z" fill="url(#roseBlush)"/>
+            <path d="M66 28 Q84 16 104 8" stroke="#6c5884" stroke-width="1.6" fill="none"/>
+            <ellipse cx="76" cy="21" rx="5.5" ry="3" transform="rotate(-24 76 21)" fill="url(#lavFloret)"/>
+            <ellipse cx="85" cy="16" rx="5" ry="2.8" transform="rotate(-26 85 16)" fill="url(#lavFloret)"/>
+            <ellipse cx="94" cy="12" rx="4.2" ry="2.4" transform="rotate(-28 94 12)" fill="url(#lavFloret)"/>
+          </svg>
+          <svg class="corner-flora bottom-left" viewBox="0 0 120 120" fill="none">
+            <path d="M8 106 C28 74, 58 42, 108 14" stroke="url(#leafSage)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M22 86 C16 68, 22 54, 34 48 C34 64, 30 76, 22 86 Z" fill="url(#leafSage)"/>
+            <circle cx="38" cy="38" r="22" fill="url(#roseOuter)"/>
+            <path d="M24 34 C28 22, 44 22, 50 34 C54 44, 42 52, 30 48 Z" fill="url(#roseInner)" opacity="0.7"/>
+            <path d="M66 28 Q84 16 104 8" stroke="#6c5884" stroke-width="1.6" fill="none"/>
+            <ellipse cx="78" cy="20" rx="5" ry="2.8" transform="rotate(-24 78 20)" fill="url(#lavFloret)"/>
+            <ellipse cx="90" cy="14" rx="4.3" ry="2.4" transform="rotate(-26 90 14)" fill="url(#lavFloret)"/>
+          </svg>
+          <svg class="corner-flora bottom-right" viewBox="0 0 120 120" fill="none">
+            <path d="M8 106 C28 74, 58 42, 108 14" stroke="url(#leafSage)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M22 86 C16 68, 22 54, 34 48 C34 64, 30 76, 22 86 Z" fill="url(#leafSage)"/>
+            <circle cx="38" cy="38" r="22" fill="url(#roseOuter)"/>
+            <path d="M24 34 C28 22, 44 22, 50 34 C54 44, 42 52, 30 48 Z" fill="url(#roseInner)" opacity="0.7"/>
+            <path d="M66 28 Q84 16 104 8" stroke="#6c5884" stroke-width="1.6" fill="none"/>
+            <ellipse cx="78" cy="20" rx="5" ry="2.8" transform="rotate(-24 78 20)" fill="url(#lavFloret)"/>
+            <ellipse cx="90" cy="14" rx="4.3" ry="2.4" transform="rotate(-26 90 14)" fill="url(#lavFloret)"/>
+          </svg>
+
+          <!-- Realistic Lavender & Rose Botanical Banner -->
+          <svg class="botanical-banner" viewBox="0 0 280 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Stems -->
+            <path d="M18 54 Q88 30 140 44 Q192 30 262 54" stroke="url(#stemGold)" stroke-width="1.6" fill="none"/>
+            <!-- Sage Leaves -->
+            <path d="M56 44 C44 30, 50 18, 66 22 C64 32, 62 38, 56 44 Z" fill="url(#leafSage)"/>
+            <path d="M224 44 C236 30, 230 18, 214 22 C216 32, 218 38, 224 44 Z" fill="url(#leafSage)"/>
+            <path d="M104 38 C98 24, 108 16, 118 22 C114 30, 110 34, 104 38 Z" fill="url(#leafSage)"/>
+            <path d="M176 38 C182 24, 172 16, 162 22 C166 30, 170 34, 176 38 Z" fill="url(#leafSage)"/>
+            <!-- Center Blush Rose -->
+            <circle cx="140" cy="42" r="16" fill="url(#roseOuter)"/>
+            <path d="M128 38 C132 28, 148 28, 152 38 C155 48, 144 55, 134 52 Z" fill="url(#roseBlush)"/>
+            <path d="M135 41 C138 36, 144 37, 145 42 C145 46, 139 48, 136 45 Z" fill="#b48bc9" opacity="0.5"/>
+            <!-- Left Lavender Spikes -->
+            <g transform="translate(88, 30) rotate(-22)">
+              <path d="M-26 10 L26 2" stroke="#6d5987" stroke-width="1.3"/>
+              <ellipse cx="-14" cy="7" rx="5.5" ry="2.8" fill="url(#lavFloret)"/>
+              <ellipse cx="-4" cy="5.5" rx="6" ry="3" fill="url(#lavFloret)"/>
+              <ellipse cx="6" cy="4" rx="5.2" ry="2.7" fill="url(#lavFloret)"/>
+              <ellipse cx="15" cy="3" rx="4.2" ry="2.2" fill="url(#lavFloret)"/>
+              <ellipse cx="23" cy="2.2" rx="3" ry="1.8" fill="#d4af37"/>
+            </g>
+            <!-- Right Lavender Spikes -->
+            <g transform="translate(192, 30) rotate(22) scale(-1, 1)">
+              <path d="M-26 10 L26 2" stroke="#6d5987" stroke-width="1.3"/>
+              <ellipse cx="-14" cy="7" rx="5.5" ry="2.8" fill="url(#lavFloret)"/>
+              <ellipse cx="-4" cy="5.5" rx="6" ry="3" fill="url(#lavFloret)"/>
+              <ellipse cx="6" cy="4" rx="5.2" ry="2.7" fill="url(#lavFloret)"/>
+              <ellipse cx="15" cy="3" rx="4.2" ry="2.2" fill="url(#lavFloret)"/>
+              <ellipse cx="23" cy="2.2" rx="3" ry="1.8" fill="#d4af37"/>
+            </g>
           </svg>
 
           <div class="eyebrow">We Are Getting Married</div>
@@ -799,7 +917,7 @@
           </div>
 
           <!-- Save The Date Button -->
-          <button class="btn-outline" onclick="downloadICS()">Save the Date (.ics)</button>
+          <button class="btn-outline" onclick="downloadICS()">Save the Date</button>
 
           <div class="divider"><span></span><i>✦</i><span></span></div>
 
@@ -928,9 +1046,7 @@
   </main>
 
   <script>
-    /* -----------------------------
-       1. FLOATING BALLOONS
-    ------------------------------ */
+    /* 1. FLOATING BALLOONS */
     const balloonsLayer = document.getElementById('balloons-layer');
     const balloonColors = ['gold', 'silver', 'pearl', 'lavender'];
 
@@ -950,13 +1066,10 @@
     }
     spawnBalloons(14);
 
-    /* -----------------------------
-       2. PETALS & GOLD SPARKLES FX
-    ------------------------------ */
+    /* 2. REALISTIC PETALS & GOLD SPARKLES FX */
     const canvas = document.getElementById('fx-canvas');
     const ctx = canvas.getContext('2d');
-    let particles = [];
-    let animId;
+    const particles = [];
 
     function resizeCanvas() {
       canvas.width = window.innerWidth;
@@ -965,10 +1078,10 @@
     window.addEventListener('resize', resizeCanvas);
     resizeCanvas();
 
-    function burstParticles(count = 75) {
+    function burstParticles(count = 85) {
       const cx = canvas.width / 2;
       const cy = canvas.height * 0.42;
-      const palette = ['#d4af37', '#f3e5ab', '#e6e0f8', '#b39ddb', '#ffffff'];
+      const palette = ['#d4af37', '#f3e5ab', '#cbb6e8', '#9575cd', '#f4dce9', '#fffdf9'];
       for (let i = 0; i < count; i++) {
         const angle = Math.random() * Math.PI * 2;
         const speed = 1.5 + Math.random() * 5.2;
@@ -977,11 +1090,13 @@
           y: cy,
           vx: Math.cos(angle) * speed,
           vy: Math.sin(angle) * speed - 2.2,
-          size: 3 + Math.random() * 5,
+          size: 4.5 + Math.random() * 5.5,
           color: palette[Math.floor(Math.random() * palette.length)],
           alpha: 1,
-          decay: 0.008 + Math.random() * 0.012,
-          gravity: 0.08
+          decay: 0.007 + Math.random() * 0.011,
+          gravity: 0.075,
+          spin: (Math.random() - 0.5) * 0.14,
+          rot: Math.random() * Math.PI * 2
         });
       }
     }
@@ -990,36 +1105,39 @@
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       for (let i = particles.length - 1; i >= 0; i--) {
         const p = particles[i];
-        p.x += p.vx;
+        p.x += p.vx + Math.sin(p.rot) * 0.45;
         p.y += p.vy;
         p.vy += p.gravity;
+        p.rot += p.spin;
         p.alpha -= p.decay;
         if (p.alpha <= 0) {
           particles.splice(i, 1);
           continue;
         }
         ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
         ctx.globalAlpha = p.alpha;
         ctx.fillStyle = p.color;
         ctx.beginPath();
-        ctx.ellipse(p.x, p.y, p.size, p.size * 0.65, p.x * 0.05, 0, Math.PI * 2);
+        ctx.moveTo(0, -p.size);
+        ctx.bezierCurveTo(p.size * 0.9, -p.size * 0.6, p.size * 0.85, p.size * 0.7, 0, p.size);
+        ctx.bezierCurveTo(-p.size * 0.85, p.size * 0.7, -p.size * 0.9, -p.size * 0.6, 0, -p.size);
         ctx.fill();
         ctx.restore();
       }
-      animId = requestAnimationFrame(animateFX);
+      requestAnimationFrame(animateFX);
     }
     animateFX();
 
-    /* -----------------------------
-       3. ENVELOPE -> SCROLL REVEAL
-    ------------------------------ */
+    /* 3. ENVELOPE -> SCROLL REVEAL */
     function openInvitation() {
       const envWrap = document.getElementById('envelope-wrapper');
       const envScreen = document.getElementById('envelope-screen');
       const scrollWrap = document.getElementById('scroll-wrapper');
 
       envWrap.classList.add('open');
-      burstParticles(90);
+      burstParticles(95);
 
       setTimeout(() => {
         envScreen.classList.add('hidden');
@@ -1027,7 +1145,7 @@
         requestAnimationFrame(() => {
           setTimeout(() => {
             scrollWrap.classList.add('unrolled');
-            burstParticles(50);
+            burstParticles(55);
           }, 80);
         });
       }, 750);
@@ -1047,15 +1165,11 @@
       }, 500);
     }
 
-    /* -----------------------------
-       4. COUNTDOWN (26 OCT 2027, 3:30 PM IST)
-    ------------------------------ */
+    /* 4. COUNTDOWN (26 OCT 2027, 3:30 PM IST) */
     const targetDate = new Date('2027-10-26T15:30:00+05:30').getTime();
 
     function updateCountdown() {
-      const now = Date.now();
-      const diff = Math.max(0, targetDate - now);
-
+      const diff = Math.max(0, targetDate - Date.now());
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
       const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
       const mins = Math.floor((diff / (1000 * 60)) % 60);
@@ -1069,9 +1183,7 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    /* -----------------------------
-       5. PHOTO GALLERY CAROUSEL
-    ------------------------------ */
+    /* 5. PHOTO GALLERY CAROUSEL */
     const slides = document.querySelectorAll('.gallery-slide');
     const dotsWrap = document.getElementById('gallery-dots');
     const captionEl = document.getElementById('gallery-caption');
@@ -1106,6 +1218,8 @@
     }
 
     function handleImgError(img, filename) {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = '1';
       img.style.display = 'none';
       const fallback = document.createElement('div');
       fallback.className = 'photo-fallback';
@@ -1113,7 +1227,6 @@
       img.parentNode.appendChild(fallback);
     }
 
-    // Touch swipe support for gallery
     const viewport = document.getElementById('gallery-viewport');
     let touchStartX = 0;
     viewport.addEventListener('touchstart', (e) => {
@@ -1124,9 +1237,7 @@
       if (Math.abs(dx) > 40) changeSlide(dx < 0 ? 1 : -1);
     }, { passive: true });
 
-    /* -----------------------------
-       6. SAVE THE DATE (.ICS)
-    ------------------------------ */
+    /* 6. SAVE THE DATE (.ICS DOWNLOAD) */
     function downloadICS() {
       const ics = [
         'BEGIN:VCALENDAR',
@@ -1153,9 +1264,7 @@
       URL.revokeObjectURL(url);
     }
 
-    /* -----------------------------
-       7. WHATSAPP RSVP
-    ------------------------------ */
+    /* 7. WHATSAPP RSVP */
     function sendRSVP(event) {
       event.preventDefault();
       const name = document.getElementById('rsvp-name').value.trim();
@@ -1170,8 +1279,8 @@
       }
       errorEl.style.display = 'none';
 
-      let message = `Hello Jason & Cimmie!%0A%0A`;
-      message += `*Wedding RSVP - 26 Oct 2027*%0A`;
+      let message = 'Hello Jason & Cimmie!%0A%0A';
+      message += '*Wedding RSVP - 26 Oct 2027*%0A';
       message += `*Name:* ${encodeURIComponent(name)}%0A`;
       message += `*Status:* ${encodeURIComponent(status)}%0A`;
       message += `*Guests:* ${encodeURIComponent(guests)}`;
